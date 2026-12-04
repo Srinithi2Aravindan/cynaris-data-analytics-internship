@@ -1,0 +1,7 @@
+order_id,customer_name,city,product,category,quantity,price,order_status,order_date,email
+101,Arun,Chennai,Laptop,Electronics,1,55000,Delivered,2026-11-01,arun@gmail.com
+103,Karthik,Madurai,Chair,Furniture,1,5000,Delivered,2026-11-03,
+106,Meena,Salem,Laptop,Electronics,1,55000,Delivered,2026-11-06,meena@gmail.com
+107,Anu,Chennai,Mobile,Electronics,1,20000,Delivered,2026-11-07,anu@gmail.com
+109,Sneha,Coimbatore,Headphones,Electronics,2,2500,Delivered,2026-11-09,
+111,Nisha,Salem,Mobile,Electronics,2,20000,Delivered,2026-11-11,nisha@gmail.com
