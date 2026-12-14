@@ -1,0 +1,7 @@
+Dimension,Assessment,Status
+Completeness,Missing values checked,Pass
+Accuracy,ZIP code range validated,Pass
+Consistency,City formatting checked,Pass
+Timeliness,Not measurable - no timestamp,Not Measurable
+Uniqueness,Duplicate customer IDs checked,Pass
+Validity,State code format validated,Pass
