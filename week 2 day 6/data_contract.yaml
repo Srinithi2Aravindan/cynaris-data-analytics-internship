@@ -1,0 +1,56 @@
+
+dataContractSpecification: 0.9.3
+
+id: olist-customers-v1
+
+info:
+  title: Olist Customers Data Contract
+  owner: Data Producer - Srinithi
+  consumer: BI Dashboard Team
+  description: Customer information for analytics and dashboard reporting.
+
+terms:
+  usage: Customer analytics and business reporting only.
+
+models:
+  customers:
+    fields:
+      customer_id:
+        type: string
+        required: true
+        unique: true
+        description: Unique customer record identifier.
+
+      customer_unique_id:
+        type: string
+        required: true
+        description: Customer identity across records.
+
+      customer_zip_code_prefix:
+        type: integer
+        required: true
+        minimum: 0
+        maximum: 99999
+
+      customer_city:
+        type: string
+        required: true
+
+      customer_state:
+        type: string
+        required: true
+        pattern: "^[A-Z]{2}$"
+
+quality:
+  completeness: All required fields must be populated.
+  uniqueness: customer_id must be unique.
+  validity: ZIP code must be between 0 and 99999.
+  consistency: City names must use lowercase and trimmed whitespace.
+
+privacy:
+  classification: Confidential
+  pii_fields:
+    - customer_id
+    - customer_unique_id
+  handling: Restrict access and use pseudonymisation for analytics.
+
